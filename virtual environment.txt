@@ -17,7 +17,7 @@ pip freeze > requirements.txt
 pip install -r requirements.txt
 
 *) Deactivating the Virtual Environment
-deactivate
+venv\Scripts\activate
 
 *) Uninstalling a Package:
 pip uninstall <package-name>
