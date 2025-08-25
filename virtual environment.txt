@@ -1,0 +1,29 @@
+1) Create a Virtual Environment:
+python -m venv venv
+
+2) Activate the Virtual Environment:
+.\venv\Scripts\activate
+
+*) Installing a Package:
+pip install <package-name>
+
+*) Checking Installed Packages:
+pip list
+
+*) Saving Project Dependencies:
+pip freeze > requirements.txt
+
+*) Installing Dependencies from requirements.txt:
+pip install -r requirements.txt
+
+*) Deactivating the Virtual Environment
+deactivate
+
+*) Uninstalling a Package:
+pip uninstall <package-name>
+
+*) Checking Python Version (within the environment):
+python --version
+
+*) Creating a Virtual Environment for a Specific Python Version:
+python3.8 -m venv venv  # For Python 3.8, for example
